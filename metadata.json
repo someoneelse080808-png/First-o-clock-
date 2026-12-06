@@ -1,0 +1,6 @@
+{
+  "name": "Scholar's Hour — 1-Hour Pomodoro Study Timer",
+  "description": "A calm, distraction-free 60-minute Pomodoro study timer featuring two 25-minute study sessions and two 5-minute breaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
